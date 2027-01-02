@@ -183,12 +183,12 @@
 <circle cx="154" cy="280" r="2" fill="#fff" opacity="0">
   <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.7;0.85;1" dur="11.4s" begin="11.0s" repeatCount="indefinite"/>
 </circle>
-<text x="360" y="30" text-anchor="middle" fill="#e0f0ff" font-size="17" font-weight="bold" letter-spacing="1">OpenSearch Solar System</text><text x="360" y="48" text-anchor="middle" fill="#3a6a8a" font-size="10">Repos orbit by activity · Planet size = stars · Color = language</text><path d="M307,300 Q299,239 293,211" fill="none" stroke="#3178c6" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
-<path d="M265,494 Q208,509 163,511" fill="none" stroke="#3178c6" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
-<path d="M428,276 Q443,288 473,284" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
-<path d="M328,492 Q312,521 261,525" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
-<path d="M177,301 Q154,243 135,201" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
-<path d="M237,607 Q203,600 131,601" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<text x="360" y="30" text-anchor="middle" fill="#e0f0ff" font-size="17" font-weight="bold" letter-spacing="1">OpenSearch Solar System</text><text x="360" y="48" text-anchor="middle" fill="#3a6a8a" font-size="10">Repos orbit by activity · Planet size = stars · Color = language</text><path d="M307,300 Q294,226 281,185" fill="none" stroke="#3178c6" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<path d="M249,517 Q211,512 186,494" fill="none" stroke="#3178c6" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<path d="M498,189 Q560,189 635,174" fill="none" stroke="#3178c6" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<path d="M321,519 Q295,559 232,573" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<path d="M124,283 Q128,235 135,201" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
+<path d="M237,607 Q213,590 150,580" fill="none" stroke="#f89820" stroke-width="0.5" opacity="0.12" stroke-dasharray="4,4"/>
 <circle cx="161" cy="342" r="1.5" fill="#8899aa" opacity="0.29">
   <animateTransform attributeName="transform" type="rotate" from="0 360 360" to="360 360 360" dur="130s" repeatCount="indefinite"/>
 </circle>
@@ -462,63 +462,63 @@
 </g>
 <g>
   <animateMotion dur="40s" repeatCount="indefinite" begin="-22.3s" rotate="0" path="M440,360 A80,80 0 1,1 280,360 A80,80 0 1,1 440,360"/>
-  <circle cx="0" cy="0" r="13.61509433962264" fill="#3178c6" opacity="0.85" filter="url(#glow)"/><rect x="-12" y="-8" width="24" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-13" y="-4" width="27" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-13" y="1" width="27" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-11" y="6" width="23" height="3" rx="1.5" fill="#fff" opacity="0.08"/><circle cx="-3" cy="-3" r="4" fill="#fff" opacity="0.1"/>
-  <text x="0" y="29.61509433962264" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">security-dashboard</text>
-  <text x="0" y="40.615094339622644" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 93</text>
+  <circle cx="0" cy="0" r="8.181132075471698" fill="#3178c6" opacity="0.85" filter="url(#glow)"/><rect x="-7" y="-6" width="14" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-8" y="-3" width="16" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-8" y="0" width="16" height="3" rx="1.5" fill="#fff" opacity="0.08"/><rect x="-7" y="3" width="14" height="3" rx="1.5" fill="#fff" opacity="0.08"/><circle cx="-2" cy="-2" r="2" fill="#fff" opacity="0.1"/>
+  <text x="0" y="24.181132075471698" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">dashboards-investi</text>
+  <text x="0" y="35.181132075471695" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 3</text>
 </g>
 <g>
   <animateMotion dur="55s" repeatCount="indefinite" begin="-32.3s" rotate="0" path="M468,360 A108,108 0 1,1 252,360 A108,108 0 1,1 468,360"/>
-  <circle cx="0" cy="0" r="24.0" fill="#f89820" opacity="0.85" filter="url(#glow)"/><ellipse cx="0" cy="0" rx="43" ry="8" fill="none" stroke="#f89820" stroke-width="2.5" opacity="0.4"/><ellipse cx="0" cy="0" rx="48" ry="10" fill="none" stroke="#f89820" stroke-width="1" opacity="0.2"/><circle cx="-6" cy="-6" r="7" fill="#fff" opacity="0.1"/>
-  <text x="0" y="40.0" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">security</text>
-  <text x="0" y="51.0" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 265</text>
+  <circle cx="0" cy="0" r="12.588679245283018" fill="#A97BFF" opacity="0.85" filter="url(#glow)"/><ellipse cx="0" cy="0" rx="23" ry="4" fill="none" stroke="#A97BFF" stroke-width="2.5" opacity="0.4"/><ellipse cx="0" cy="0" rx="25" ry="5" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0.2"/><circle cx="-3" cy="-3" r="4" fill="#fff" opacity="0.1"/>
+  <text x="0" y="28.588679245283018" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">index-management</text>
+  <text x="0" y="39.58867924528302" text-anchor="middle" fill="#A97BFF" font-size="8" font-weight="bold">&#9733; 76</text>
 </g>
 <g>
   <animateMotion dur="70s" repeatCount="indefinite" begin="-39.3s" rotate="0" path="M496,360 A136,136 0 1,1 224,360 A136,136 0 1,1 496,360"/>
-  <circle cx="0" cy="0" r="17.781132075471696" fill="#f89820" opacity="0.85" filter="url(#glow)"/><circle cx="-5.3" cy="-3.6" r="3.2" fill="#000" opacity="0.15"/><circle cx="4.4" cy="2.7" r="2.1" fill="#000" opacity="0.15"/><circle cx="-1.8" cy="6.2" r="1.8" fill="#000" opacity="0.15"/><circle cx="6.2" cy="-5.3" r="1.4" fill="#000" opacity="0.15"/><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
-  <text x="0" y="33.781132075471696" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">ml-commons</text>
-  <text x="0" y="44.781132075471696" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 162</text>
+  <circle cx="0" cy="0" r="16.33207547169811" fill="#8338ec" opacity="0.85" filter="url(#glow)"/><circle cx="-4.9" cy="-3.3" r="2.9" fill="#000" opacity="0.15"/><circle cx="4.1" cy="2.4" r="2.0" fill="#000" opacity="0.15"/><circle cx="-1.6" cy="5.7" r="1.6" fill="#000" opacity="0.15"/><circle cx="5.7" cy="-4.9" r="1.3" fill="#000" opacity="0.15"/><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
+  <text x="0" y="32.33207547169811" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-net</text>
+  <text x="0" y="43.33207547169811" text-anchor="middle" fill="#8338ec" font-size="8" font-weight="bold">&#9733; 138</text>
 </g>
 <g>
   <animateMotion dur="85s" repeatCount="indefinite" begin="-28.0s" rotate="0" path="M524,360 A164,164 0 1,1 196,360 A164,164 0 1,1 524,360"/>
-  <circle cx="0" cy="0" r="18.166037735849056" fill="#3178c6" opacity="0.1"><animate attributeName="r" values="16.166037735849056;22.166037735849056;16.166037735849056" dur="2s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="12.166037735849056" fill="#3178c6" opacity="0.9" filter="url(#glow)"/><circle cx="-3" cy="-3" r="4" fill="#fff" opacity="0.1"/>
-  <text x="0" y="28.166037735849056" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-api-spe</text>
-  <text x="0" y="39.16603773584906" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 69</text>
-</g>
-<g>
-  <animateMotion dur="100s" repeatCount="indefinite" begin="-12.2s" rotate="0" path="M552,360 A192,192 0 1,1 168,360 A192,192 0 1,1 552,360"/>
-  <circle cx="0" cy="0" r="17.962264150943398" fill="#f89820" opacity="0.75" filter="url(#glow)"/><line x1="7.2" y1="0.0" x2="14.6" y2="4.5" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="3.6" y1="6.2" x2="3.4" y2="14.9" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-3.6" y1="6.2" x2="-11.2" y2="10.4" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-7.2" y1="0.0" x2="-14.6" y2="-4.5" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-3.6" y1="-6.2" x2="-3.4" y2="-14.9" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="3.6" y1="-6.2" x2="11.2" y2="-10.4" stroke="#fff" stroke-width="0.5" opacity="0.2"/><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
-  <text x="0" y="33.9622641509434" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-java</text>
-  <text x="0" y="44.9622641509434" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 165</text>
-</g>
-<g>
-  <animateMotion dur="115s" repeatCount="indefinite" begin="-40.7s" rotate="0" path="M580,360 A220,220 0 1,1 140,360 A220,220 0 1,1 580,360"/>
-  <circle cx="0" cy="0" r="16.33207547169811" fill="#ffbe0b" opacity="0.85" filter="url(#glow)"/><line x1="-6.5" y1="-4.9" x2="1.6" y2="6.5" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><line x1="1.6" y1="-8.2" x2="4.9" y2="3.3" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><line x1="-3.3" y1="1.6" x2="6.5" y2="7.3" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
-  <text x="0" y="32.33207547169811" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-net</text>
-  <text x="0" y="43.33207547169811" text-anchor="middle" fill="#ffbe0b" font-size="8" font-weight="bold">&#9733; 138</text>
-</g>
-<g>
-  <animateMotion dur="130s" repeatCount="indefinite" begin="-86.5s" rotate="0" path="M608,360 A248,248 0 1,1 112,360 A248,248 0 1,1 608,360"/>
-  <circle cx="0" cy="0" r="8.0" fill="#3178c6" opacity="0.85" filter="url(#glow)"/><circle r="2" fill="#c0d0e0" opacity="0.7"><animateMotion dur="6s" repeatCount="indefinite" rotate="0" path="M16.0,0 A16.0,16.0 0 1,1 -16.0,0 A16.0,16.0 0 1,1 16.0,0"/></circle><circle cx="-2" cy="-2" r="2" fill="#fff" opacity="0.1"/>
-  <text x="0" y="24.0" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">genai-observabilit</text>
-  <text x="0" y="35.0" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 0</text>
-</g>
-<g>
-  <animateMotion dur="145s" repeatCount="indefinite" begin="-108.8s" rotate="0" path="M636,360 A276,276 0 1,1 84,360 A276,276 0 1,1 636,360"/>
-  <circle cx="0" cy="0" r="11.260377358490565" fill="#f89820" opacity="0.8" filter="url(#glow)"/><polygon points="7.9,0.0 3.9,6.8 -3.9,6.8 -7.9,0.0 -3.9,-6.8 3.9,-6.8" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.2"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity="0.1"/>
+  <circle cx="0" cy="0" r="17.260377358490565" fill="#f89820" opacity="0.1"><animate attributeName="r" values="15.260377358490565;21.260377358490565;15.260377358490565" dur="2s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="11.260377358490565" fill="#f89820" opacity="0.9" filter="url(#glow)"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity="0.1"/>
   <text x="0" y="27.260377358490565" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-hadoop</text>
   <text x="0" y="38.260377358490565" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 54</text>
 </g>
 <g>
+  <animateMotion dur="100s" repeatCount="indefinite" begin="-12.2s" rotate="0" path="M552,360 A192,192 0 1,1 168,360 A192,192 0 1,1 552,360"/>
+  <circle cx="0" cy="0" r="12.166037735849056" fill="#3178c6" opacity="0.75" filter="url(#glow)"/><line x1="4.9" y1="0.0" x2="9.9" y2="3.1" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="2.4" y1="4.2" x2="2.3" y2="10.1" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-2.4" y1="4.2" x2="-7.6" y2="7.0" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-4.9" y1="0.0" x2="-9.9" y2="-3.1" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="-2.4" y1="-4.2" x2="-2.3" y2="-10.1" stroke="#fff" stroke-width="0.5" opacity="0.2"/><line x1="2.4" y1="-4.2" x2="7.6" y2="-7.0" stroke="#fff" stroke-width="0.5" opacity="0.2"/><circle cx="-3" cy="-3" r="4" fill="#fff" opacity="0.1"/>
+  <text x="0" y="28.166037735849056" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-api-spe</text>
+  <text x="0" y="39.16603773584906" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 69</text>
+</g>
+<g>
+  <animateMotion dur="115s" repeatCount="indefinite" begin="-40.7s" rotate="0" path="M580,360 A220,220 0 1,1 140,360 A220,220 0 1,1 580,360"/>
+  <circle cx="0" cy="0" r="13.61509433962264" fill="#3178c6" opacity="0.85" filter="url(#glow)"/><line x1="-5.4" y1="-4.1" x2="1.4" y2="5.4" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><line x1="1.4" y1="-6.8" x2="4.1" y2="2.7" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><line x1="-2.7" y1="1.4" x2="5.4" y2="6.1" stroke="#ffe066" stroke-width="1" opacity="0.4" stroke-linecap="round"/><circle cx="-3" cy="-3" r="4" fill="#fff" opacity="0.1"/>
+  <text x="0" y="29.61509433962264" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">security-dashboard</text>
+  <text x="0" y="40.615094339622644" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 93</text>
+</g>
+<g>
+  <animateMotion dur="130s" repeatCount="indefinite" begin="-86.5s" rotate="0" path="M608,360 A248,248 0 1,1 112,360 A248,248 0 1,1 608,360"/>
+  <circle cx="0" cy="0" r="24.0" fill="#f89820" opacity="0.85" filter="url(#glow)"/><circle r="6" fill="#c0d0e0" opacity="0.7"><animateMotion dur="6s" repeatCount="indefinite" rotate="0" path="M32.0,0 A32.0,32.0 0 1,1 -32.0,0 A32.0,32.0 0 1,1 32.0,0"/></circle><circle cx="-6" cy="-6" r="7" fill="#fff" opacity="0.1"/>
+  <text x="0" y="40.0" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">security</text>
+  <text x="0" y="51.0" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 265</text>
+</g>
+<g>
+  <animateMotion dur="145s" repeatCount="indefinite" begin="-108.8s" rotate="0" path="M636,360 A276,276 0 1,1 84,360 A276,276 0 1,1 636,360"/>
+  <circle cx="0" cy="0" r="17.781132075471696" fill="#f89820" opacity="0.8" filter="url(#glow)"/><polygon points="12.4,0.0 6.2,10.8 -6.2,10.8 -12.4,0.0 -6.2,-10.8 6.2,-10.8" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.2"/><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
+  <text x="0" y="33.781132075471696" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">ml-commons</text>
+  <text x="0" y="44.781132075471696" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 162</text>
+</g>
+<g>
   <animateMotion dur="160s" repeatCount="indefinite" begin="-138.9s" rotate="0" path="M664,360 A304,304 0 1,1 56,360 A304,304 0 1,1 664,360"/>
-  <circle cx="0" cy="0" r="17.962264150943398" fill="#3572A5" opacity="0.85" filter="url(#glow)"/><ellipse cx="3.59245283018868" cy="-1.79622641509434" rx="6.286792452830189" ry="3.59245283018868" fill="#fff" opacity="0.1"><animateTransform attributeName="transform" type="rotate" from="0 3.59245283018868 -1.79622641509434" to="360 3.59245283018868 -1.79622641509434" dur="8s" repeatCount="indefinite"/></ellipse><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
-  <text x="0" y="33.9622641509434" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-mcp-ser</text>
-  <text x="0" y="44.9622641509434" text-anchor="middle" fill="#3572A5" font-size="8" font-weight="bold">&#9733; 165</text>
+  <circle cx="0" cy="0" r="17.962264150943398" fill="#f89820" opacity="0.85" filter="url(#glow)"/><ellipse cx="3.59245283018868" cy="-1.79622641509434" rx="6.286792452830189" ry="3.59245283018868" fill="#fff" opacity="0.1"><animateTransform attributeName="transform" type="rotate" from="0 3.59245283018868 -1.79622641509434" to="360 3.59245283018868 -1.79622641509434" dur="8s" repeatCount="indefinite"/></ellipse><circle cx="-4" cy="-4" r="5" fill="#fff" opacity="0.1"/>
+  <text x="0" y="33.9622641509434" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">opensearch-java</text>
+  <text x="0" y="44.9622641509434" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 165</text>
 </g>
 <g>
   <animateMotion dur="175s" repeatCount="indefinite" begin="-126.2s" rotate="0" path="M692,360 A332,332 0 1,1 28,360 A332,332 0 1,1 692,360"/>
-  <circle cx="0" cy="0" r="21.20377358490566" fill="#f89820" opacity="0.12"/><circle cx="0" cy="0" r="18.20377358490566" fill="#f89820" opacity="0.85" filter="url(#glow)"/><circle cx="-5" cy="-5" r="5" fill="#fff" opacity="0.1"/>
-  <text x="0" y="34.20377358490566" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">spring-data-opense</text>
-  <text x="0" y="45.20377358490566" text-anchor="middle" fill="#f89820" font-size="8" font-weight="bold">&#9733; 169</text>
+  <circle cx="0" cy="0" r="11.0" fill="#3178c6" opacity="0.12"/><circle cx="0" cy="0" r="8.0" fill="#3178c6" opacity="0.85" filter="url(#glow)"/><circle cx="-2" cy="-2" r="2" fill="#fff" opacity="0.1"/>
+  <text x="0" y="24.0" text-anchor="middle" fill="#a0b8d0" font-size="8" font-weight="600">genai-observabilit</text>
+  <text x="0" y="35.0" text-anchor="middle" fill="#3178c6" font-size="8" font-weight="bold">&#9733; 0</text>
 </g>
 <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/opensearch-project" target="_blank">
 <circle cx="670" cy="660" r="18" fill="none" stroke="#8338ec" stroke-width="1.5" opacity="0.15"><animateTransform attributeName="transform" type="rotate" from="0 670 660" to="360 670 660" dur="3.0s" repeatCount="indefinite"/><animate attributeName="r" values="18;20;18" dur="4.0s" repeatCount="indefinite"/></circle>
@@ -526,5 +526,5 @@
 <circle cx="670" cy="660" r="12" fill="none" stroke="#8338ec" stroke-width="1.5" opacity="0.25"><animateTransform attributeName="transform" type="rotate" from="0 670 660" to="360 670 660" dur="4.0s" repeatCount="indefinite"/><animate attributeName="r" values="12;14;12" dur="5.0s" repeatCount="indefinite"/></circle>
 <circle cx="670" cy="660" r="9" fill="none" stroke="#8338ec" stroke-width="1.5" opacity="0.30000000000000004"><animateTransform attributeName="transform" type="rotate" from="0 670 660" to="-360 670 660" dur="4.5s" repeatCount="indefinite"/><animate attributeName="r" values="9;11;9" dur="5.5s" repeatCount="indefinite"/></circle>
 <circle cx="670" cy="660" r="6" fill="#8338ec" opacity="0.3" filter="url(#glow)"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/></circle><circle cx="670" cy="660" r="3" fill="#c0a0ff" opacity="0.5"/><text x="670" y="688" text-anchor="middle" fill="#8338ec" font-size="7" opacity="0.6">explore ↗</text></a>
-<circle cx="60" cy="680" r="4" fill="#3178c6"/><text x="68" y="683" fill="#5a7a9a" font-size="8">TypeScript</text><circle cx="150" cy="680" r="4" fill="#f89820"/><text x="158" y="683" fill="#5a7a9a" font-size="8">Java</text><circle cx="204" cy="680" r="4" fill="#888"/><text x="212" y="683" fill="#5a7a9a" font-size="8">C#</text><circle cx="246" cy="680" r="4" fill="#3572A5"/><text x="254" y="683" fill="#5a7a9a" font-size="8">Python</text><text x="360" y="708" text-anchor="middle" fill="#1a2a3a" font-size="8">Jan 01, 2027 19:43 UTC</text>
+<circle cx="60" cy="680" r="4" fill="#3178c6"/><text x="68" y="683" fill="#5a7a9a" font-size="8">TypeScript</text><circle cx="150" cy="680" r="4" fill="#A97BFF"/><text x="158" y="683" fill="#5a7a9a" font-size="8">Kotlin</text><circle cx="216" cy="680" r="4" fill="#888"/><text x="224" y="683" fill="#5a7a9a" font-size="8">C#</text><circle cx="258" cy="680" r="4" fill="#f89820"/><text x="266" y="683" fill="#5a7a9a" font-size="8">Java</text><text x="360" y="708" text-anchor="middle" fill="#1a2a3a" font-size="8">Jan 02, 2027 05:48 UTC</text>
 </svg>
